@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Luxury Jewelry Design System */
+
+
+/* Luxury Jewelry Design System */
+
+@layer base {
+  :root {
+    /* Warm ivory/cream background */
+    --background: 40 33% 98%;
+    --foreground: 30 20% 15%;
+
+    /* Cards with subtle warmth */
+    --card: 40 40% 99%;
+    --card-foreground: 30 20% 15%;
+
+    --popover: 40 40% 99%;
+    --popover-foreground: 30 20% 15%;
+
+    /* Rose gold primary */
+    --primary: 15 45% 65%;
+    --primary-foreground: 40 33% 98%;
+
+    /* Champagne secondary */
+    --secondary: 38 35% 92%;
+    --secondary-foreground: 30 20% 25%;
+
+    /* Muted warm tones */
+    --muted: 38 25% 94%;
+    --muted-foreground: 30 15% 45%;
+
+    /* Soft blush accent */
+    --accent: 350 30% 95%;
+    --accent-foreground: 350 40% 35%;
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 15 45% 65%;
+
+    --radius: 0.75rem;
+
+    /* Custom jewelry tokens */
+    --gold: 43 70% 55%;
+    --gold-light: 43 60% 85%;
+    --rose-gold: 15 45% 65%;
+    --rose-gold-light: 15 40% 92%;
+    --champagne: 38 40% 88%;
+    --ivory: 40 33% 98%;
+    --charcoal: 30 20% 15%;
+    --warm-gray: 30 10% 55%;
+
+    /* Gradients */
+    --gradient-gold: linear-gradient(135deg, hsl(43 70% 55%) 0%, hsl(38 50% 70%) 100%);
+    --gradient-rose: linear-gradient(135deg, hsl(15 45% 65%) 0%, hsl(350 35% 75%) 100%);
+    --gradient-shimmer: linear-gradient(90deg, transparent 0%, hsl(43 60% 85% / 0.5) 50%, transparent 100%);
+    --gradient-premium: linear-gradient(180deg, hsl(40 33% 98%) 0%, hsl(38 35% 94%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(30 20% 15% / 0.08);
+    --shadow-card: 0 8px 32px -8px hsl(30 20% 15% / 0.1);
+    --shadow-elevated: 0 16px 48px -12px hsl(30 20% 15% / 0.15);
+    --shadow-glow: 0 0 40px -10px hsl(15 45% 65% / 0.3);
+
+    --sidebar-background: 40 33% 97%;
+    --sidebar-foreground: 30 20% 25%;
+    --sidebar-primary: 15 45% 65%;
+    --sidebar-primary-foreground: 40 33% 98%;
+    --sidebar-accent: 38 35% 94%;
+    --sidebar-accent-foreground: 30 20% 25%;
+    --sidebar-border: 35 20% 90%;
+    --sidebar-ring: 15 45% 65%;
+  }
+
+  .dark {
+    --background: 30 15% 8%;
+    --foreground: 40 20% 95%;
+
+    --card: 30 15% 10%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 30 15% 10%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 15 50% 60%;
+    --primary-foreground: 30 15% 8%;
+
+    --secondary: 30 15% 15%;
+    --secondary-foreground: 40 20% 90%;
+
+    --muted: 30 15% 18%;
+    --muted-foreground: 40 15% 60%;
+
+    --accent: 30 20% 20%;
+    --accent-foreground: 40 20% 90%;
+
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 20%;
+    --input: 30 15% 20%;
+    --ring: 15 50% 60%;
+
+    --gold: 43 65% 50%;
+    --gold-light: 43 40% 25%;
+    --rose-gold: 15 50% 60%;
+    --rose-gold-light: 15 30% 20%;
+    --champagne: 38 30% 25%;
+    --ivory: 40 20% 12%;
+    --charcoal: 40 20% 90%;
+    --warm-gray: 30 10% 60%;
+
+    --sidebar-background: 30 15% 10%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 15 50% 60%;
+    --sidebar-primary-foreground: 30 15% 8%;
+    --sidebar-accent: 30 15% 15%;
+    --sidebar-accent-foreground: 40 20% 90%;
+    --sidebar-border: 30 15% 20%;
+    --sidebar-ring: 15 50% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-sans {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .text-gradient-gold {
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-premium {
+    background: var(--gradient-premium);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+}
+
+@layer utilities {
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .shimmer::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-shimmer);
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out forwards;
+  }
+
+  @keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .animate-pulse-soft {
+    animation: pulseSoft 2s ease-in-out infinite;
+  }
+
+  @keyframes pulseSoft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+}
